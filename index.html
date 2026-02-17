@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html>
+
+<body>
+
+    <p>Click the button to get a time-based greeting:</p>
+
+    <button onclick="myFunction()">Try it</button>
+
+    <p id="hour"></p>
+
+    <p id="greet"></p>
+
+    <script>
+
+        function myFunction() {
+
+            var greeting;
+
+            var Day = new Date().getDay();
+
+            
+
+            if (Day < "1") {
+
+                greeting = "Hello";
+
+                document.body.style.backgroundColor = "yellow";
+
+            }
+
+            else if (Day < "2") {
+
+                greeting = "Hi";
+
+                document.body.style.backgroundColor = "orange";
+
+            }
+
+            else if (Day < "3") {
+
+                greeting = "hiiii";
+
+                document.body.style.backgroundColor = "blue";
+
+            }
+
+            else {
+
+                greeting = "hiya";
+
+                document.body.style.backgroundColor = "black";
+
+                document.body.style.color = "white";
+
+            }
+
+            
+
+            document.getElementById("hour").innerHTML = "Today is : "
+
+                + Day; 
+
+            document.getElementById("greet").innerHTML = greeting;
+
+        }
+
+    </script>
+
+</body>
+
+</html>
